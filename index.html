@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tahir ❤️ Nilofer</title>
+    <style>
+        body {
+            background: pink;
+            text-align: center;
+            padding: 50px 20px;
+            font-family: Arial;
+        }
+        h1 {
+            color: red;
+            font-size: 3rem;
+            margin: 30px 0;
+        }
+        .btn {
+            background: red;
+            color: white;
+            padding: 20px 40px;
+            font-size: 1.5rem;
+            border: none;
+            border-radius: 30px;
+            margin: 30px;
+            cursor: pointer;
+        }
+        .message {
+            display: none;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin: 30px auto;
+            max-width: 500px;
+            font-size: 1.8rem;
+            color: red;
+        }
+        .footer {
+            margin-top: 50px;
+            color: #ff3399;
+        }
+    </style>
+</head>
+<body>
+    <h1>💖 MERI JAN NILOFER 💖</h1>
+    <p style="color:#ff3399;font-size:1.2rem;">Tahir ka special gift</p>
+    
+    <button class="btn" onclick="showMessage()">
+        🎁 SURPRISE KHOLO 🎁
+    </button>
+    
+    <div class="message" id="msg">
+        "Tahir ka dil hai<br>
+        thoda peyar se<br>
+        aur fir...<br>
+        💔 FAT JAYE!"
+        <br><br>
+        <span style="color:#ff3399;font-size:1.2rem;">
+            - Tumhare Tahir ki zubani 💘
+        </span>
+        <br><br>
+        <button class="btn" onclick="location.reload()" style="background:#ff6666;">
+            🔄 Phir Se Dekho
+        </button>
+    </div>
+    
+    <div class="footer">
+        Made with ❤️ by Tahir<br>
+        For my beautiful wife Nilofer
+    </div>
+    
+    <script>
+        function showMessage() {
+            document.getElementById('msg').style.display = 'block';
+            document.querySelector('.btn').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
